@@ -1,0 +1,6 @@
+{
+  "name": "Sryun AI 2",
+  "description": "Ứng dụng học tiếng Anh thông minh dành cho học sinh THCS, bám sát chương trình Global Success với mascot Sryun vui nhộn.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
